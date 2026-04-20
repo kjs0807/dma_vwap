@@ -1,0 +1,18 @@
+[submodule "biscuit-extractor"]
+	path = biscuit-extractor
+	url = git@github.com:kjs0807/dma_vwap-biscuit-extractor.git
+[submodule "datamanager"]
+	path = datamanager
+	url = git@github.com:kjs0807/dma_vwap-datamanager.git
+[submodule "ibks_handover"]
+	path = ibks_handover
+	url = git@github.com:kjs0807/dma_vwap-handover.git
+[submodule "krxdata-joiner"]
+	path = krxdata-joiner
+	url = git@github.com:kjs0807/dma_vwap-krxdata-joiner.git
+[submodule "multiasset-mongodb"]
+	path = multiasset-mongodb
+	url = git@github.com:kjs0807/dma_vwap-multiasset-mongodb.git
+[submodule "rustic-trader"]
+	path = rustic-trader
+	url = git@github.com:kjs0807/dma_vwap-rustic_trader.git
